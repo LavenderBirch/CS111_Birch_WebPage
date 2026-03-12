@@ -1,0 +1,28 @@
+body {
+	background-color: #ab9cb8;
+}
+p {
+  color: #745f87;
+  font-size: 16pt;
+}
+li {
+	Color: #4d3c5c;
+}
+h1 {
+	Color: #4d3c5c;
+}
+h2 {
+	Color: #4d3c5c;
+}
+h3 {
+	Color: #4d3c5c;
+}
+p {
+  font-family: "Times New Roman", Comic Sans, san-serif;
+  font-size: 14pt;
+  text-indent: .25in;
+}
+img {
+  border: 2px solid purple;
+  border-radius: 25px;
+}
